@@ -1,7 +1,4 @@
-
-Sure. Here is a simple wiki page for the Node.js library mathlib-n:
-
-**mathlib-n**
+# mathlib-n
 
 mathlib-n is a Node.js library that provides a comprehensive set of mathematical functions and algorithms. It is built on top of the popular math.js library, and it extends math.js with a number of new features, including:
 
