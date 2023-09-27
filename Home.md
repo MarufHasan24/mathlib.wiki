@@ -19,6 +19,7 @@ const math = require('mathlib-n');
 ```
 
 **Full doc:** https://github.com/MarufHasan24/mathlib_wiki
+
 Here are some examples:
  
 Once you have imported the library, you can access all of its contents, such as functions, constants, and variables. For example, to calculate the square root of a number, you would simply write:
